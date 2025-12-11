@@ -1,0 +1,20 @@
+Algorithm: stochastic_q_learning
+Date: 2025-11-12 21:13:30
+Discretization: 10 bins per dimension
+Total states: 10,000
+
+--- Parameters ---
+alpha: 0.2
+gamma: 0.99
+epsilon_start: 1.0
+epsilon_end: 0.005
+epsilon_decay: 0.9995
+episodes: 40000
+discretization: 10 bins
+k: 3
+
+--- Statistics ---
+Average reward: 219.07
+Max reward: 500.00
+Standard deviation: 86.86
+Average last 100: 244.68

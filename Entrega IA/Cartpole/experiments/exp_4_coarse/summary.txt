@@ -1,0 +1,19 @@
+Algorithm: q_learning
+Date: 2025-11-12 22:10:42
+Discretization: 10 bins per dimension
+Total states: 10,000
+
+--- Parameters ---
+alpha: 0.2
+gamma: 0.99
+epsilon_start: 1.0
+epsilon_end: 0.005
+epsilon_decay: 0.9995
+episodes: 40000
+discretization: 10 bins
+
+--- Statistics ---
+Average reward: 249.46
+Max reward: 500.00
+Standard deviation: 133.34
+Average last 100: 227.04

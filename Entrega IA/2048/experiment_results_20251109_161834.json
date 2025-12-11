@@ -1,0 +1,2517 @@
+{
+  "timestamp": "20251109_161834",
+  "comparison_results": [
+    {
+      "agent_name": "Random Agent",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 89.6,
+      "max_tile_std": 31.353468707624682,
+      "max_tile_max": 128,
+      "moves_mean": 104.4,
+      "moves_std": 26.76639684380399,
+      "time_mean": 0.07367737293243408,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 136,
+          "time_seconds": 0.5728304386138916,
+          "moves_per_second": 237.41755122001976,
+          "total_nodes_explored": 0,
+          "total_prunes": 0,
+          "final_score": 270
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 74,
+          "time_seconds": 0.013466835021972656,
+          "moves_per_second": 5494.980808724595,
+          "total_nodes_explored": 0,
+          "total_prunes": 0,
+          "final_score": 162
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 126,
+          "time_seconds": 0.02168869972229004,
+          "moves_per_second": 5809.476898723741,
+          "total_nodes_explored": 0,
+          "total_prunes": 0,
+          "final_score": 270
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 82,
+          "time_seconds": 0.014184951782226562,
+          "moves_per_second": 5780.773967997849,
+          "total_nodes_explored": 0,
+          "total_prunes": 0,
+          "final_score": 190
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 131,
+          "time_seconds": 0.022775888442993164,
+          "moves_per_second": 5751.696594751332,
+          "total_nodes_explored": 0,
+          "total_prunes": 0,
+          "final_score": 274
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 144,
+          "time_seconds": 0.025615930557250977,
+          "moves_per_second": 5621.501810295883,
+          "total_nodes_explored": 0,
+          "total_prunes": 0,
+          "final_score": 318
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 68,
+          "time_seconds": 0.01240992546081543,
+          "moves_per_second": 5479.484966667307,
+          "total_nodes_explored": 0,
+          "total_prunes": 0,
+          "final_score": 156
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 110,
+          "time_seconds": 0.020518064498901367,
+          "moves_per_second": 5361.129457697626,
+          "total_nodes_explored": 0,
+          "total_prunes": 0,
+          "final_score": 206
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 86,
+          "time_seconds": 0.016505002975463867,
+          "moves_per_second": 5210.541320583009,
+          "total_nodes_explored": 0,
+          "total_prunes": 0,
+          "final_score": 174
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 87,
+          "time_seconds": 0.016777992248535156,
+          "moves_per_second": 5185.364178934804,
+          "total_nodes_explored": 0,
+          "total_prunes": 0,
+          "final_score": 188
+        }
+      ]
+    },
+    {
+      "agent_name": "Minimax (AB, depth=2, balanced)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 73.6,
+      "max_tile_std": 28.8,
+      "max_tile_max": 128,
+      "moves_mean": 112.8,
+      "moves_std": 27.425535546275118,
+      "time_mean": 0.5720886707305908,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 32,
+          "total_moves": 72,
+          "time_seconds": 0.3390777111053467,
+          "moves_per_second": 212.3407043337939,
+          "total_nodes_explored": 1621,
+          "total_prunes": 141,
+          "final_score": 160
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 92,
+          "time_seconds": 0.4811105728149414,
+          "moves_per_second": 191.22423242897156,
+          "total_nodes_explored": 2238,
+          "total_prunes": 149,
+          "final_score": 208
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 93,
+          "time_seconds": 0.45713305473327637,
+          "moves_per_second": 203.44186235725778,
+          "total_nodes_explored": 2279,
+          "total_prunes": 172,
+          "final_score": 210
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 93,
+          "time_seconds": 0.5518620014190674,
+          "moves_per_second": 168.52039053397084,
+          "total_nodes_explored": 2778,
+          "total_prunes": 138,
+          "final_score": 212
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 124,
+          "time_seconds": 0.5900499820709229,
+          "moves_per_second": 210.15168844644663,
+          "total_nodes_explored": 2939,
+          "total_prunes": 194,
+          "final_score": 282
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 173,
+          "time_seconds": 0.8341140747070312,
+          "moves_per_second": 207.4056837618564,
+          "total_nodes_explored": 4064,
+          "total_prunes": 322,
+          "final_score": 378
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 108,
+          "time_seconds": 0.5580182075500488,
+          "moves_per_second": 193.54207181548543,
+          "total_nodes_explored": 2715,
+          "total_prunes": 150,
+          "final_score": 240
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 115,
+          "time_seconds": 0.5830132961273193,
+          "moves_per_second": 197.2510760284378,
+          "total_nodes_explored": 2949,
+          "total_prunes": 164,
+          "final_score": 262
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 116,
+          "time_seconds": 0.65824294090271,
+          "moves_per_second": 176.22672844910176,
+          "total_nodes_explored": 3273,
+          "total_prunes": 175,
+          "final_score": 260
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 142,
+          "time_seconds": 0.6682648658752441,
+          "moves_per_second": 212.49059654515708,
+          "total_nodes_explored": 3305,
+          "total_prunes": 253,
+          "final_score": 314
+        }
+      ]
+    },
+    {
+      "agent_name": "Expectimax (depth=2, balanced)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 70.4,
+      "max_tile_std": 39.96798718974975,
+      "max_tile_max": 128,
+      "moves_mean": 98.1,
+      "moves_std": 26.09770104817664,
+      "time_mean": 0.9293379306793212,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 151,
+          "time_seconds": 1.3901538848876953,
+          "moves_per_second": 108.62106824396542,
+          "total_nodes_explored": 6731,
+          "total_prunes": 0,
+          "final_score": 340
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 102,
+          "time_seconds": 0.8971967697143555,
+          "moves_per_second": 113.68743562515745,
+          "total_nodes_explored": 4362,
+          "total_prunes": 0,
+          "final_score": 236
+        },
+        {
+          "won": false,
+          "max_tile": 32,
+          "total_moves": 81,
+          "time_seconds": 0.7583801746368408,
+          "moves_per_second": 106.80658950346084,
+          "total_nodes_explored": 3780,
+          "total_prunes": 0,
+          "final_score": 176
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 91,
+          "time_seconds": 0.8792300224304199,
+          "moves_per_second": 103.49965046513356,
+          "total_nodes_explored": 4377,
+          "total_prunes": 0,
+          "final_score": 206
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 99,
+          "time_seconds": 1.0409560203552246,
+          "moves_per_second": 95.10488249658847,
+          "total_nodes_explored": 5179,
+          "total_prunes": 0,
+          "final_score": 214
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 104,
+          "time_seconds": 1.0501923561096191,
+          "moves_per_second": 99.02947721430994,
+          "total_nodes_explored": 5229,
+          "total_prunes": 0,
+          "final_score": 232
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 137,
+          "time_seconds": 1.3073999881744385,
+          "moves_per_second": 104.78813005903203,
+          "total_nodes_explored": 6317,
+          "total_prunes": 0,
+          "final_score": 300
+        },
+        {
+          "won": false,
+          "max_tile": 32,
+          "total_moves": 73,
+          "time_seconds": 0.6807880401611328,
+          "moves_per_second": 107.22867573102774,
+          "total_nodes_explored": 3379,
+          "total_prunes": 0,
+          "final_score": 154
+        },
+        {
+          "won": false,
+          "max_tile": 32,
+          "total_moves": 77,
+          "time_seconds": 0.7180421352386475,
+          "moves_per_second": 107.23604677378492,
+          "total_nodes_explored": 3561,
+          "total_prunes": 0,
+          "final_score": 174
+        },
+        {
+          "won": false,
+          "max_tile": 32,
+          "total_moves": 66,
+          "time_seconds": 0.5710399150848389,
+          "moves_per_second": 115.57861063038727,
+          "total_nodes_explored": 2857,
+          "total_prunes": 0,
+          "final_score": 160
+        }
+      ]
+    },
+    {
+      "agent_name": "Minimax (AB, depth=3, balanced)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 665.6,
+      "max_tile_std": 307.2,
+      "max_tile_max": 1024,
+      "moves_mean": 541.0,
+      "moves_std": 223.94017058134077,
+      "time_mean": 4.405525660514831,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 379,
+          "time_seconds": 3.0623748302459717,
+          "moves_per_second": 123.76016033594375,
+          "total_nodes_explored": 32177,
+          "total_prunes": 7466,
+          "final_score": 836
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 866,
+          "time_seconds": 7.177809953689575,
+          "moves_per_second": 120.64961396126881,
+          "total_nodes_explored": 70481,
+          "total_prunes": 16267,
+          "final_score": 1888
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 285,
+          "time_seconds": 2.2244861125946045,
+          "moves_per_second": 128.1194781960588,
+          "total_nodes_explored": 23667,
+          "total_prunes": 5424,
+          "final_score": 632
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 266,
+          "time_seconds": 2.091181993484497,
+          "moves_per_second": 127.2007892324901,
+          "total_nodes_explored": 22274,
+          "total_prunes": 5152,
+          "final_score": 588
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 424,
+          "time_seconds": 3.3389980792999268,
+          "moves_per_second": 126.9842000295185,
+          "total_nodes_explored": 34735,
+          "total_prunes": 8136,
+          "final_score": 950
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 534,
+          "time_seconds": 4.100358009338379,
+          "moves_per_second": 130.23253061899456,
+          "total_nodes_explored": 41509,
+          "total_prunes": 9319,
+          "final_score": 1180
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 736,
+          "time_seconds": 6.340686798095703,
+          "moves_per_second": 116.0757538475237,
+          "total_nodes_explored": 58017,
+          "total_prunes": 13142,
+          "final_score": 1622
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 844,
+          "time_seconds": 6.769221067428589,
+          "moves_per_second": 124.68199687864659,
+          "total_nodes_explored": 68340,
+          "total_prunes": 15932,
+          "final_score": 1838
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 744,
+          "time_seconds": 6.34998083114624,
+          "moves_per_second": 117.16570802083822,
+          "total_nodes_explored": 58821,
+          "total_prunes": 13508,
+          "final_score": 1634
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 332,
+          "time_seconds": 2.600158929824829,
+          "moves_per_second": 127.68450274013313,
+          "total_nodes_explored": 26279,
+          "total_prunes": 6033,
+          "final_score": 736
+        }
+      ]
+    },
+    {
+      "agent_name": "Expectimax (depth=3, balanced)",
+      "num_games": 10,
+      "wins": 1,
+      "win_rate": 0.1,
+      "max_tile_mean": 870.4,
+      "max_tile_std": 501.65549932199485,
+      "max_tile_max": 2048,
+      "moves_mean": 641.5,
+      "moves_std": 240.49501034325016,
+      "time_mean": 10.373245358467102,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 958,
+          "time_seconds": 14.52298092842102,
+          "moves_per_second": 65.96441906256476,
+          "total_nodes_explored": 168340,
+          "total_prunes": 0,
+          "final_score": 2098
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 969,
+          "time_seconds": 14.906643152236938,
+          "moves_per_second": 65.0045748129812,
+          "total_nodes_explored": 171274,
+          "total_prunes": 0,
+          "final_score": 2120
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 675,
+          "time_seconds": 10.781312942504883,
+          "moves_per_second": 62.60833013564056,
+          "total_nodes_explored": 127958,
+          "total_prunes": 0,
+          "final_score": 1490
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 609,
+          "time_seconds": 9.697960138320923,
+          "moves_per_second": 62.79671099013617,
+          "total_nodes_explored": 113016,
+          "total_prunes": 0,
+          "final_score": 1370
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 239,
+          "time_seconds": 4.920929670333862,
+          "moves_per_second": 48.56805847903633,
+          "total_nodes_explored": 56036,
+          "total_prunes": 0,
+          "final_score": 518
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 322,
+          "time_seconds": 5.199441909790039,
+          "moves_per_second": 61.92972353315566,
+          "total_nodes_explored": 62654,
+          "total_prunes": 0,
+          "final_score": 726
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 813,
+          "time_seconds": 13.317177772521973,
+          "moves_per_second": 61.04897102729268,
+          "total_nodes_explored": 153619,
+          "total_prunes": 0,
+          "final_score": 1812
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 536,
+          "time_seconds": 8.059932231903076,
+          "moves_per_second": 66.50179983876143,
+          "total_nodes_explored": 95799,
+          "total_prunes": 0,
+          "final_score": 1204
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 468,
+          "time_seconds": 8.440917015075684,
+          "moves_per_second": 55.44421289347361,
+          "total_nodes_explored": 101518,
+          "total_prunes": 0,
+          "final_score": 1036
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 826,
+          "time_seconds": 13.885157823562622,
+          "moves_per_second": 59.487980655020515,
+          "total_nodes_explored": 166391,
+          "total_prunes": 0,
+          "final_score": 1814
+        }
+      ]
+    },
+    {
+      "agent_name": "Minimax (AB, depth=4, balanced)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 524.8,
+      "max_tile_std": 283.05080815994853,
+      "max_tile_max": 1024,
+      "moves_mean": 455.4,
+      "moves_std": 172.0227891879445,
+      "time_mean": 42.90291678905487,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 493,
+          "time_seconds": 45.47964811325073,
+          "moves_per_second": 10.840013510490682,
+          "total_nodes_explored": 240557,
+          "total_prunes": 18543,
+          "final_score": 1102
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 473,
+          "time_seconds": 41.41565299034119,
+          "moves_per_second": 11.42080266391819,
+          "total_nodes_explored": 210252,
+          "total_prunes": 16503,
+          "final_score": 1048
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 737,
+          "time_seconds": 66.36058068275452,
+          "moves_per_second": 11.105990821920704,
+          "total_nodes_explored": 352898,
+          "total_prunes": 26979,
+          "final_score": 1632
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 706,
+          "time_seconds": 69.63716888427734,
+          "moves_per_second": 10.138263966090104,
+          "total_nodes_explored": 368171,
+          "total_prunes": 26870,
+          "final_score": 1572
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 434,
+          "time_seconds": 39.361047983169556,
+          "moves_per_second": 11.026129187047424,
+          "total_nodes_explored": 210879,
+          "total_prunes": 16093,
+          "final_score": 962
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 271,
+          "time_seconds": 30.20197319984436,
+          "moves_per_second": 8.972923663192859,
+          "total_nodes_explored": 160214,
+          "total_prunes": 11182,
+          "final_score": 596
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 469,
+          "time_seconds": 41.55936670303345,
+          "moves_per_second": 11.285061279958517,
+          "total_nodes_explored": 221815,
+          "total_prunes": 16905,
+          "final_score": 1024
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 281,
+          "time_seconds": 29.221994161605835,
+          "moves_per_second": 9.616044628781701,
+          "total_nodes_explored": 146737,
+          "total_prunes": 11006,
+          "final_score": 630
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 522,
+          "time_seconds": 49.34477210044861,
+          "moves_per_second": 10.578628247332697,
+          "total_nodes_explored": 258959,
+          "total_prunes": 19425,
+          "final_score": 1164
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 168,
+          "time_seconds": 16.44696307182312,
+          "moves_per_second": 10.214651742473784,
+          "total_nodes_explored": 88225,
+          "total_prunes": 6287,
+          "final_score": 368
+        }
+      ]
+    },
+    {
+      "agent_name": "Expectimax (depth=4, balanced)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 614.4,
+      "max_tile_std": 285.06953537689714,
+      "max_tile_max": 1024,
+      "moves_mean": 550.2,
+      "moves_std": 204.46701445465476,
+      "time_mean": 224.13690218925476,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 490,
+          "time_seconds": 197.4864799976349,
+          "moves_per_second": 2.481182509333643,
+          "total_nodes_explored": 1001876,
+          "total_prunes": 0,
+          "final_score": 1108
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 488,
+          "time_seconds": 199.8669672012329,
+          "moves_per_second": 2.44162408042478,
+          "total_nodes_explored": 1017881,
+          "total_prunes": 0,
+          "final_score": 1066
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 274,
+          "time_seconds": 142.50927782058716,
+          "moves_per_second": 1.9226818365114011,
+          "total_nodes_explored": 722467,
+          "total_prunes": 0,
+          "final_score": 610
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 532,
+          "time_seconds": 223.09385991096497,
+          "moves_per_second": 2.3846465349262282,
+          "total_nodes_explored": 1138364,
+          "total_prunes": 0,
+          "final_score": 1174
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 716,
+          "time_seconds": 261.0064628124237,
+          "moves_per_second": 2.7432270920991115,
+          "total_nodes_explored": 1342048,
+          "total_prunes": 0,
+          "final_score": 1586
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 976,
+          "time_seconds": 343.8559319972992,
+          "moves_per_second": 2.8383980300437743,
+          "total_nodes_explored": 1754903,
+          "total_prunes": 0,
+          "final_score": 2144
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 531,
+          "time_seconds": 231.0775580406189,
+          "moves_per_second": 2.2979297708636017,
+          "total_nodes_explored": 1175795,
+          "total_prunes": 0,
+          "final_score": 1190
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 749,
+          "time_seconds": 282.2753703594208,
+          "moves_per_second": 2.6534373121051953,
+          "total_nodes_explored": 1443271,
+          "total_prunes": 0,
+          "final_score": 1658
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 479,
+          "time_seconds": 218.55306482315063,
+          "moves_per_second": 2.191687407301282,
+          "total_nodes_explored": 1112934,
+          "total_prunes": 0,
+          "final_score": 1078
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 267,
+          "time_seconds": 141.64404892921448,
+          "moves_per_second": 1.8850068323973934,
+          "total_nodes_explored": 725108,
+          "total_prunes": 0,
+          "final_score": 588
+        }
+      ]
+    },
+    {
+      "agent_name": "Minimax (AB, depth=5, balanced)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 870.4,
+      "max_tile_std": 234.62787558173903,
+      "max_tile_max": 1024,
+      "moves_mean": 766.8,
+      "moves_std": 180.5806191151199,
+      "time_mean": 102.72169749736786,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 518,
+          "time_seconds": 74.65555000305176,
+          "moves_per_second": 6.938533035773299,
+          "total_nodes_explored": 772153,
+          "total_prunes": 228539,
+          "final_score": 1156
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 946,
+          "time_seconds": 132.17629075050354,
+          "moves_per_second": 7.1571080912360685,
+          "total_nodes_explored": 1359058,
+          "total_prunes": 401992,
+          "final_score": 2088
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 741,
+          "time_seconds": 103.42021298408508,
+          "moves_per_second": 7.164943666418764,
+          "total_nodes_explored": 1071457,
+          "total_prunes": 316715,
+          "final_score": 1658
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 952,
+          "time_seconds": 110.95561003684998,
+          "moves_per_second": 8.580007803876045,
+          "total_nodes_explored": 1144916,
+          "total_prunes": 335626,
+          "final_score": 2120
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 838,
+          "time_seconds": 116.49006390571594,
+          "moves_per_second": 7.193746590080469,
+          "total_nodes_explored": 1209913,
+          "total_prunes": 354802,
+          "final_score": 1854
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 904,
+          "time_seconds": 117.23178720474243,
+          "moves_per_second": 7.711219128828824,
+          "total_nodes_explored": 1212951,
+          "total_prunes": 356725,
+          "final_score": 1986
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 962,
+          "time_seconds": 124.08552885055542,
+          "moves_per_second": 7.752717088860551,
+          "total_nodes_explored": 1282386,
+          "total_prunes": 377482,
+          "final_score": 2118
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 491,
+          "time_seconds": 68.1372389793396,
+          "moves_per_second": 7.206044849408703,
+          "total_nodes_explored": 704914,
+          "total_prunes": 209753,
+          "final_score": 1114
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 791,
+          "time_seconds": 110.8898401260376,
+          "moves_per_second": 7.133205342355512,
+          "total_nodes_explored": 1158083,
+          "total_prunes": 342381,
+          "final_score": 1768
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 525,
+          "time_seconds": 69.17485213279724,
+          "moves_per_second": 7.589463277668309,
+          "total_nodes_explored": 713516,
+          "total_prunes": 209608,
+          "final_score": 1142
+        }
+      ]
+    },
+    {
+      "agent_name": "Expectimax (depth=5, balanced)",
+      "num_games": 10,
+      "wins": 4,
+      "win_rate": 0.4,
+      "max_tile_mean": 1382.4,
+      "max_tile_std": 563.2,
+      "max_tile_max": 2048,
+      "moves_mean": 878.9,
+      "moves_std": 157.02767272044758,
+      "time_mean": 684.9454470872879,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 923,
+          "time_seconds": 673.5905191898346,
+          "moves_per_second": 1.370268692484188,
+          "total_nodes_explored": 8117012,
+          "total_prunes": 0,
+          "final_score": 2032
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 950,
+          "time_seconds": 746.8507671356201,
+          "moves_per_second": 1.2720077983497473,
+          "total_nodes_explored": 9020397,
+          "total_prunes": 0,
+          "final_score": 2102
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 715,
+          "time_seconds": 655.1357619762421,
+          "moves_per_second": 1.091376843546405,
+          "total_nodes_explored": 7927055,
+          "total_prunes": 0,
+          "final_score": 1586
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 958,
+          "time_seconds": 742.6659998893738,
+          "moves_per_second": 1.2899472981699742,
+          "total_nodes_explored": 8951750,
+          "total_prunes": 0,
+          "final_score": 2156
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 838,
+          "time_seconds": 673.2318279743195,
+          "moves_per_second": 1.24474210098095,
+          "total_nodes_explored": 8144143,
+          "total_prunes": 0,
+          "final_score": 1818
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 478,
+          "time_seconds": 443.1735289096832,
+          "moves_per_second": 1.078584276402967,
+          "total_nodes_explored": 5430094,
+          "total_prunes": 0,
+          "final_score": 1068
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 959,
+          "time_seconds": 736.9469919204712,
+          "moves_per_second": 1.3013147628174213,
+          "total_nodes_explored": 8948347,
+          "total_prunes": 0,
+          "final_score": 2112
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 988,
+          "time_seconds": 793.3310949802399,
+          "moves_per_second": 1.245381665046936,
+          "total_nodes_explored": 9665753,
+          "total_prunes": 0,
+          "final_score": 2166
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 1013,
+          "time_seconds": 714.7426609992981,
+          "moves_per_second": 1.4172933214644017,
+          "total_nodes_explored": 8639112,
+          "total_prunes": 0,
+          "final_score": 2210
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 967,
+          "time_seconds": 669.7853178977966,
+          "moves_per_second": 1.443746188756493,
+          "total_nodes_explored": 8080504,
+          "total_prunes": 0,
+          "final_score": 2114
+        }
+      ]
+    }
+  ],
+  "alpha_beta_results": [
+    {
+      "agent_name": "Minimax sin AB (depth=2)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 84.8,
+      "max_tile_std": 37.89670170344644,
+      "max_tile_max": 128,
+      "moves_mean": 116.2,
+      "moves_std": 40.6762830160279,
+      "time_mean": 0.8944464445114135,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 107,
+          "time_seconds": 0.8059580326080322,
+          "moves_per_second": 132.76125514098342,
+          "total_nodes_explored": 3864,
+          "total_prunes": 0,
+          "final_score": 238
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 92,
+          "time_seconds": 0.7271549701690674,
+          "moves_per_second": 126.5204856931797,
+          "total_nodes_explored": 3552,
+          "total_prunes": 0,
+          "final_score": 202
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 147,
+          "time_seconds": 1.1297478675842285,
+          "moves_per_second": 130.1175281829336,
+          "total_nodes_explored": 5415,
+          "total_prunes": 0,
+          "final_score": 330
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 75,
+          "time_seconds": 0.5669898986816406,
+          "moves_per_second": 132.2774888483715,
+          "total_nodes_explored": 2780,
+          "total_prunes": 0,
+          "final_score": 174
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 194,
+          "time_seconds": 1.2739369869232178,
+          "moves_per_second": 152.28382721546078,
+          "total_nodes_explored": 6232,
+          "total_prunes": 0,
+          "final_score": 434
+        },
+        {
+          "won": false,
+          "max_tile": 16,
+          "total_moves": 41,
+          "time_seconds": 0.34774184226989746,
+          "moves_per_second": 117.90355665102311,
+          "total_nodes_explored": 1715,
+          "total_prunes": 0,
+          "final_score": 94
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 113,
+          "time_seconds": 0.9456210136413574,
+          "moves_per_second": 119.49819046941901,
+          "total_nodes_explored": 4177,
+          "total_prunes": 0,
+          "final_score": 246
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 134,
+          "time_seconds": 1.186621904373169,
+          "moves_per_second": 112.92560798528768,
+          "total_nodes_explored": 5146,
+          "total_prunes": 0,
+          "final_score": 298
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 150,
+          "time_seconds": 1.171924114227295,
+          "moves_per_second": 127.99463564149126,
+          "total_nodes_explored": 5506,
+          "total_prunes": 0,
+          "final_score": 330
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 109,
+          "time_seconds": 0.7887678146362305,
+          "moves_per_second": 138.19022274668927,
+          "total_nodes_explored": 3744,
+          "total_prunes": 0,
+          "final_score": 246
+        }
+      ]
+    },
+    {
+      "agent_name": "Minimax with AB (depth=2)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 70.4,
+      "max_tile_std": 39.96798718974975,
+      "max_tile_max": 128,
+      "moves_mean": 110.0,
+      "moves_std": 42.95579122772621,
+      "time_mean": 0.5921685934066773,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 32,
+          "total_moves": 67,
+          "time_seconds": 0.3547699451446533,
+          "moves_per_second": 188.85478016657112,
+          "total_nodes_explored": 1638,
+          "total_prunes": 118,
+          "final_score": 154
+        },
+        {
+          "won": false,
+          "max_tile": 32,
+          "total_moves": 86,
+          "time_seconds": 0.4378499984741211,
+          "moves_per_second": 196.4142978182127,
+          "total_nodes_explored": 2082,
+          "total_prunes": 147,
+          "final_score": 196
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 114,
+          "time_seconds": 0.5586481094360352,
+          "moves_per_second": 204.06405763206638,
+          "total_nodes_explored": 2733,
+          "total_prunes": 187,
+          "final_score": 254
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 84,
+          "time_seconds": 0.42197084426879883,
+          "moves_per_second": 199.0658860461253,
+          "total_nodes_explored": 2114,
+          "total_prunes": 144,
+          "final_score": 192
+        },
+        {
+          "won": false,
+          "max_tile": 32,
+          "total_moves": 66,
+          "time_seconds": 0.3431360721588135,
+          "moves_per_second": 192.3435201223999,
+          "total_nodes_explored": 1721,
+          "total_prunes": 84,
+          "final_score": 156
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 162,
+          "time_seconds": 0.7426929473876953,
+          "moves_per_second": 218.12513579105513,
+          "total_nodes_explored": 3714,
+          "total_prunes": 260,
+          "final_score": 370
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 195,
+          "time_seconds": 1.0949618816375732,
+          "moves_per_second": 178.08839126743592,
+          "total_nodes_explored": 5416,
+          "total_prunes": 263,
+          "final_score": 428
+        },
+        {
+          "won": false,
+          "max_tile": 32,
+          "total_moves": 69,
+          "time_seconds": 0.2793269157409668,
+          "moves_per_second": 247.0223817026892,
+          "total_nodes_explored": 1412,
+          "total_prunes": 103,
+          "final_score": 162
+        },
+        {
+          "won": false,
+          "max_tile": 128,
+          "total_moves": 152,
+          "time_seconds": 1.1362671852111816,
+          "moves_per_second": 133.77135411311727,
+          "total_nodes_explored": 3736,
+          "total_prunes": 228,
+          "final_score": 324
+        },
+        {
+          "won": false,
+          "max_tile": 64,
+          "total_moves": 105,
+          "time_seconds": 0.5520620346069336,
+          "moves_per_second": 190.19601678416387,
+          "total_nodes_explored": 2715,
+          "total_prunes": 128,
+          "final_score": 236
+        }
+      ]
+    },
+    {
+      "agent_name": "Minimax sin AB (depth=3)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 665.6,
+      "max_tile_std": 307.2,
+      "max_tile_max": 1024,
+      "moves_mean": 524.2,
+      "moves_std": 190.31016788390474,
+      "time_mean": 7.5163655281066895,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 818,
+          "time_seconds": 11.083890914916992,
+          "moves_per_second": 73.80079849929902,
+          "total_nodes_explored": 127163,
+          "total_prunes": 0,
+          "final_score": 1834
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 722,
+          "time_seconds": 10.556994199752808,
+          "moves_per_second": 68.39067885600484,
+          "total_nodes_explored": 115443,
+          "total_prunes": 0,
+          "final_score": 1594
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 699,
+          "time_seconds": 9.83559799194336,
+          "moves_per_second": 71.06837841202663,
+          "total_nodes_explored": 105195,
+          "total_prunes": 0,
+          "final_score": 1548
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 358,
+          "time_seconds": 5.507622003555298,
+          "moves_per_second": 65.00082971723599,
+          "total_nodes_explored": 63145,
+          "total_prunes": 0,
+          "final_score": 782
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 482,
+          "time_seconds": 6.452462196350098,
+          "moves_per_second": 74.70016643765047,
+          "total_nodes_explored": 74508,
+          "total_prunes": 0,
+          "final_score": 1084
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 460,
+          "time_seconds": 7.072080850601196,
+          "moves_per_second": 65.04450524782894,
+          "total_nodes_explored": 77871,
+          "total_prunes": 0,
+          "final_score": 1020
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 289,
+          "time_seconds": 4.251687049865723,
+          "moves_per_second": 67.97301791276647,
+          "total_nodes_explored": 49456,
+          "total_prunes": 0,
+          "final_score": 640
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 257,
+          "time_seconds": 3.9286792278289795,
+          "moves_per_second": 65.41638680489073,
+          "total_nodes_explored": 45958,
+          "total_prunes": 0,
+          "final_score": 586
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 720,
+          "time_seconds": 9.981787919998169,
+          "moves_per_second": 72.13136622122623,
+          "total_nodes_explored": 115010,
+          "total_prunes": 0,
+          "final_score": 1594
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 437,
+          "time_seconds": 6.4928529262542725,
+          "moves_per_second": 67.30477418223384,
+          "total_nodes_explored": 75344,
+          "total_prunes": 0,
+          "final_score": 976
+        }
+      ]
+    },
+    {
+      "agent_name": "Minimax with AB (depth=3)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 563.2,
+      "max_tile_std": 250.82774966099743,
+      "max_tile_max": 1024,
+      "moves_mean": 480.5,
+      "moves_std": 147.26184162911994,
+      "time_mean": 4.0955523490905765,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 268,
+          "time_seconds": 2.072549819946289,
+          "moves_per_second": 129.30931619629067,
+          "total_nodes_explored": 21132,
+          "total_prunes": 4858,
+          "final_score": 594
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 492,
+          "time_seconds": 4.015791893005371,
+          "moves_per_second": 122.51630888965042,
+          "total_nodes_explored": 40591,
+          "total_prunes": 9281,
+          "final_score": 1074
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 498,
+          "time_seconds": 3.8244261741638184,
+          "moves_per_second": 130.21561335508952,
+          "total_nodes_explored": 39091,
+          "total_prunes": 8901,
+          "final_score": 1090
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 249,
+          "time_seconds": 2.6440517902374268,
+          "moves_per_second": 94.17364702135454,
+          "total_nodes_explored": 23724,
+          "total_prunes": 5459,
+          "final_score": 560
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 492,
+          "time_seconds": 3.9697279930114746,
+          "moves_per_second": 123.93796271838866,
+          "total_nodes_explored": 39576,
+          "total_prunes": 9001,
+          "final_score": 1102
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 424,
+          "time_seconds": 4.120934963226318,
+          "moves_per_second": 102.88927240629064,
+          "total_nodes_explored": 37178,
+          "total_prunes": 8542,
+          "final_score": 940
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 438,
+          "time_seconds": 3.7113699913024902,
+          "moves_per_second": 118.01571953926525,
+          "total_nodes_explored": 37536,
+          "total_prunes": 8636,
+          "final_score": 962
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 706,
+          "time_seconds": 5.569096088409424,
+          "moves_per_second": 126.77102150730514,
+          "total_nodes_explored": 56627,
+          "total_prunes": 12869,
+          "final_score": 1576
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 727,
+          "time_seconds": 6.9594807624816895,
+          "moves_per_second": 104.46181616295728,
+          "total_nodes_explored": 60236,
+          "total_prunes": 13582,
+          "final_score": 1628
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 511,
+          "time_seconds": 4.06809401512146,
+          "moves_per_second": 125.61164960803966,
+          "total_nodes_explored": 41625,
+          "total_prunes": 9418,
+          "final_score": 1154
+        }
+      ]
+    },
+    {
+      "agent_name": "Minimax sin AB (depth=4)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 537.6,
+      "max_tile_std": 179.20000000000002,
+      "max_tile_max": 1024,
+      "moves_mean": 467.5,
+      "moves_std": 103.0643003178113,
+      "time_mean": 142.473792219162,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 466,
+          "time_seconds": 152.9952940940857,
+          "moves_per_second": 3.0458453167417656,
+          "total_nodes_explored": 753675,
+          "total_prunes": 0,
+          "final_score": 1034
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 510,
+          "time_seconds": 154.2057228088379,
+          "moves_per_second": 3.3072702537260876,
+          "total_nodes_explored": 778882,
+          "total_prunes": 0,
+          "final_score": 1106
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 707,
+          "time_seconds": 207.0444312095642,
+          "moves_per_second": 3.414725988376841,
+          "total_nodes_explored": 1052882,
+          "total_prunes": 0,
+          "final_score": 1556
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 495,
+          "time_seconds": 152.51562881469727,
+          "moves_per_second": 3.2455690203488117,
+          "total_nodes_explored": 775282,
+          "total_prunes": 0,
+          "final_score": 1086
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 447,
+          "time_seconds": 139.86142897605896,
+          "moves_per_second": 3.1960205417071497,
+          "total_nodes_explored": 714591,
+          "total_prunes": 0,
+          "final_score": 980
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 368,
+          "time_seconds": 117.49950909614563,
+          "moves_per_second": 3.1319279785150322,
+          "total_nodes_explored": 602127,
+          "total_prunes": 0,
+          "final_score": 826
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 495,
+          "time_seconds": 139.79394602775574,
+          "moves_per_second": 3.540925870292831,
+          "total_nodes_explored": 708694,
+          "total_prunes": 0,
+          "final_score": 1086
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 450,
+          "time_seconds": 132.33954310417175,
+          "moves_per_second": 3.4003442164355984,
+          "total_nodes_explored": 677482,
+          "total_prunes": 0,
+          "final_score": 994
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 281,
+          "time_seconds": 85.62773513793945,
+          "moves_per_second": 3.281646998455949,
+          "total_nodes_explored": 433909,
+          "total_prunes": 0,
+          "final_score": 614
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 456,
+          "time_seconds": 142.85468292236328,
+          "moves_per_second": 3.1920549657291994,
+          "total_nodes_explored": 729328,
+          "total_prunes": 0,
+          "final_score": 1012
+        }
+      ]
+    },
+    {
+      "agent_name": "Minimax with AB (depth=4)",
+      "num_games": 10,
+      "wins": 0,
+      "win_rate": 0.0,
+      "max_tile_mean": 512.0,
+      "max_tile_std": 280.43394944264503,
+      "max_tile_max": 1024,
+      "moves_mean": 446.6,
+      "moves_std": 237.67338933923588,
+      "time_mean": 42.06004228591919,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 899,
+          "time_seconds": 75.52865099906921,
+          "moves_per_second": 11.90276786501958,
+          "total_nodes_explored": 398398,
+          "total_prunes": 30627,
+          "final_score": 1960
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 883,
+          "time_seconds": 73.64742302894592,
+          "moves_per_second": 11.989557321685936,
+          "total_nodes_explored": 386887,
+          "total_prunes": 30413,
+          "final_score": 1972
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 457,
+          "time_seconds": 42.843013048172,
+          "moves_per_second": 10.666850146280714,
+          "total_nodes_explored": 228578,
+          "total_prunes": 17096,
+          "final_score": 1036
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 210,
+          "time_seconds": 22.35163712501526,
+          "moves_per_second": 9.395284954987682,
+          "total_nodes_explored": 117347,
+          "total_prunes": 8604,
+          "final_score": 454
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 366,
+          "time_seconds": 37.119795083999634,
+          "moves_per_second": 9.859968223740628,
+          "total_nodes_explored": 195684,
+          "total_prunes": 13957,
+          "final_score": 814
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 256,
+          "time_seconds": 27.052992820739746,
+          "moves_per_second": 9.46290865843655,
+          "total_nodes_explored": 143907,
+          "total_prunes": 10662,
+          "final_score": 570
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 486,
+          "time_seconds": 47.361242055892944,
+          "moves_per_second": 10.261555206395379,
+          "total_nodes_explored": 249190,
+          "total_prunes": 18196,
+          "final_score": 1072
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 371,
+          "time_seconds": 38.166176080703735,
+          "moves_per_second": 9.720648964557187,
+          "total_nodes_explored": 202812,
+          "total_prunes": 14521,
+          "final_score": 816
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 285,
+          "time_seconds": 30.13414478302002,
+          "moves_per_second": 9.457709918503866,
+          "total_nodes_explored": 155888,
+          "total_prunes": 11483,
+          "final_score": 612
+        },
+        {
+          "won": false,
+          "max_tile": 256,
+          "total_moves": 253,
+          "time_seconds": 26.395347833633423,
+          "moves_per_second": 9.585022390863244,
+          "total_nodes_explored": 140447,
+          "total_prunes": 9952,
+          "final_score": 562
+        }
+      ]
+    }
+  ],
+  "evaluation_results": [
+    {
+      "agent_name": "Expectimax depth=6 (balanced)",
+      "num_games": 10,
+      "wins": 4,
+      "win_rate": 0.4,
+      "max_tile_mean": 1382.4,
+      "max_tile_std": 563.2,
+      "max_tile_max": 2048,
+      "moves_mean": 890.2,
+      "moves_std": 138.34652145970279,
+      "time_mean": 695.3123178005219,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 933,
+          "time_seconds": 737.1352229118347,
+          "moves_per_second": 1.2657107827712524,
+          "total_nodes_explored": 8862473,
+          "total_prunes": 0,
+          "final_score": 2078
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 972,
+          "time_seconds": 734.2877550125122,
+          "moves_per_second": 1.323731729645195,
+          "total_nodes_explored": 8758542,
+          "total_prunes": 0,
+          "final_score": 2148
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 848,
+          "time_seconds": 717.897057056427,
+          "moves_per_second": 1.1812278538611516,
+          "total_nodes_explored": 8647403,
+          "total_prunes": 0,
+          "final_score": 1892
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 970,
+          "time_seconds": 676.127952337265,
+          "moves_per_second": 1.4346396960026084,
+          "total_nodes_explored": 8111549,
+          "total_prunes": 0,
+          "final_score": 2120
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 829,
+          "time_seconds": 715.6362588405609,
+          "moves_per_second": 1.1584097224798329,
+          "total_nodes_explored": 8695204,
+          "total_prunes": 0,
+          "final_score": 1846
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 970,
+          "time_seconds": 622.7820649147034,
+          "moves_per_second": 1.557527190724177,
+          "total_nodes_explored": 7454062,
+          "total_prunes": 0,
+          "final_score": 2144
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 503,
+          "time_seconds": 503.75767827033997,
+          "moves_per_second": 0.9984959469542153,
+          "total_nodes_explored": 6057970,
+          "total_prunes": 0,
+          "final_score": 1120
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 949,
+          "time_seconds": 816.5604720115662,
+          "moves_per_second": 1.1621919411089958,
+          "total_nodes_explored": 9738278,
+          "total_prunes": 0,
+          "final_score": 2098
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 951,
+          "time_seconds": 707.1121556758881,
+          "moves_per_second": 1.3449068756157834,
+          "total_nodes_explored": 8424372,
+          "total_prunes": 0,
+          "final_score": 2106
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 977,
+          "time_seconds": 721.8265609741211,
+          "moves_per_second": 1.353510736265394,
+          "total_nodes_explored": 8651362,
+          "total_prunes": 0,
+          "final_score": 2154
+        }
+      ]
+    },
+    {
+      "agent_name": "Expectimax depth=6 (aggressive)",
+      "num_games": 10,
+      "wins": 5,
+      "win_rate": 0.5,
+      "max_tile_mean": 1484.8,
+      "max_tile_std": 581.520214609948,
+      "max_tile_max": 2048,
+      "moves_mean": 849.8,
+      "moves_std": 181.1743911263399,
+      "time_mean": 660.606327867508,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 848,
+          "time_seconds": 698.1464278697968,
+          "moves_per_second": 1.2146449027712432,
+          "total_nodes_explored": 8387143,
+          "total_prunes": 0,
+          "final_score": 1876
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 943,
+          "time_seconds": 738.5825011730194,
+          "moves_per_second": 1.2767700270481956,
+          "total_nodes_explored": 8936767,
+          "total_prunes": 0,
+          "final_score": 2098
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 724,
+          "time_seconds": 600.1792101860046,
+          "moves_per_second": 1.2063063626872736,
+          "total_nodes_explored": 7255141,
+          "total_prunes": 0,
+          "final_score": 1612
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 753,
+          "time_seconds": 633.3363101482391,
+          "moves_per_second": 1.1889417801164002,
+          "total_nodes_explored": 7698873,
+          "total_prunes": 0,
+          "final_score": 1640
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 982,
+          "time_seconds": 685.2789483070374,
+          "moves_per_second": 1.4329930934344384,
+          "total_nodes_explored": 8236658,
+          "total_prunes": 0,
+          "final_score": 2148
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 980,
+          "time_seconds": 670.6181979179382,
+          "moves_per_second": 1.4613382145647054,
+          "total_nodes_explored": 8128560,
+          "total_prunes": 0,
+          "final_score": 2166
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 911,
+          "time_seconds": 701.0993883609772,
+          "moves_per_second": 1.29938781166209,
+          "total_nodes_explored": 8502756,
+          "total_prunes": 0,
+          "final_score": 2000
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 947,
+          "time_seconds": 776.1647307872772,
+          "moves_per_second": 1.220101819158211,
+          "total_nodes_explored": 9431312,
+          "total_prunes": 0,
+          "final_score": 2120
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 385,
+          "time_seconds": 331.89399099349976,
+          "moves_per_second": 1.1600089499889148,
+          "total_nodes_explored": 4056990,
+          "total_prunes": 0,
+          "final_score": 846
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 1025,
+          "time_seconds": 770.7635729312897,
+          "moves_per_second": 1.3298500811368448,
+          "total_nodes_explored": 9358444,
+          "total_prunes": 0,
+          "final_score": 2254
+        }
+      ]
+    },
+    {
+      "agent_name": "Expectimax depth=6 (conservative)",
+      "num_games": 10,
+      "wins": 1,
+      "win_rate": 0.1,
+      "max_tile_mean": 921.6,
+      "max_tile_std": 446.351251818565,
+      "max_tile_max": 2048,
+      "moves_mean": 698.7,
+      "moves_std": 183.22611713399374,
+      "time_mean": 563.4479514837265,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 712,
+          "time_seconds": 610.1847927570343,
+          "moves_per_second": 1.1668596275284542,
+          "total_nodes_explored": 7455909,
+          "total_prunes": 0,
+          "final_score": 1598
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 746,
+          "time_seconds": 603.1314709186554,
+          "moves_per_second": 1.2368779212660475,
+          "total_nodes_explored": 7353503,
+          "total_prunes": 0,
+          "final_score": 1608
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 477,
+          "time_seconds": 404.23540687561035,
+          "moves_per_second": 1.1800054915693727,
+          "total_nodes_explored": 5118830,
+          "total_prunes": 0,
+          "final_score": 1064
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 493,
+          "time_seconds": 447.91003704071045,
+          "moves_per_second": 1.100667453797628,
+          "total_nodes_explored": 5611543,
+          "total_prunes": 0,
+          "final_score": 1088
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 496,
+          "time_seconds": 457.7872860431671,
+          "moves_per_second": 1.083472641381372,
+          "total_nodes_explored": 5581093,
+          "total_prunes": 0,
+          "final_score": 1104
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 504,
+          "time_seconds": 430.012734413147,
+          "moves_per_second": 1.1720583128493298,
+          "total_nodes_explored": 5231063,
+          "total_prunes": 0,
+          "final_score": 1134
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 958,
+          "time_seconds": 705.392058134079,
+          "moves_per_second": 1.3581099885560464,
+          "total_nodes_explored": 8515614,
+          "total_prunes": 0,
+          "final_score": 2096
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 904,
+          "time_seconds": 727.5638039112091,
+          "moves_per_second": 1.2425027126697508,
+          "total_nodes_explored": 8810185,
+          "total_prunes": 0,
+          "final_score": 1996
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 914,
+          "time_seconds": 655.0879380702972,
+          "moves_per_second": 1.3952325281585616,
+          "total_nodes_explored": 7881083,
+          "total_prunes": 0,
+          "final_score": 1990
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 783,
+          "time_seconds": 593.1739866733551,
+          "moves_per_second": 1.3200174275868524,
+          "total_nodes_explored": 7164466,
+          "total_prunes": 0,
+          "final_score": 1730
+        }
+      ]
+    },
+    {
+      "agent_name": "Expectimax depth=6 (value_focused)",
+      "num_games": 10,
+      "wins": 5,
+      "win_rate": 0.5,
+      "max_tile_mean": 1433.6,
+      "max_tile_std": 639.487795035996,
+      "max_tile_max": 2048,
+      "moves_mean": 866.8,
+      "moves_std": 188.0530776137418,
+      "time_mean": 658.1104886770248,
+      "individual_results": [
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 977,
+          "time_seconds": 718.782683134079,
+          "moves_per_second": 1.3592425400957442,
+          "total_nodes_explored": 8660020,
+          "total_prunes": 0,
+          "final_score": 2174
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 950,
+          "time_seconds": 706.6345808506012,
+          "moves_per_second": 1.3444006644232598,
+          "total_nodes_explored": 8547367,
+          "total_prunes": 0,
+          "final_score": 2072
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 931,
+          "time_seconds": 721.2369542121887,
+          "moves_per_second": 1.2908379064089093,
+          "total_nodes_explored": 8720246,
+          "total_prunes": 0,
+          "final_score": 2088
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 977,
+          "time_seconds": 707.9365921020508,
+          "moves_per_second": 1.3800671004998186,
+          "total_nodes_explored": 8506471,
+          "total_prunes": 0,
+          "final_score": 2136
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 493,
+          "time_seconds": 464.43629217147827,
+          "moves_per_second": 1.0615018858560163,
+          "total_nodes_explored": 5659255,
+          "total_prunes": 0,
+          "final_score": 1094
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 956,
+          "time_seconds": 735.4768981933594,
+          "moves_per_second": 1.299836884541633,
+          "total_nodes_explored": 8916396,
+          "total_prunes": 0,
+          "final_score": 2096
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 493,
+          "time_seconds": 383.912348985672,
+          "moves_per_second": 1.28414728336441,
+          "total_nodes_explored": 4660164,
+          "total_prunes": 0,
+          "final_score": 1090
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 993,
+          "time_seconds": 753.9424488544464,
+          "moves_per_second": 1.3170766568572732,
+          "total_nodes_explored": 9166359,
+          "total_prunes": 0,
+          "final_score": 2186
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 976,
+          "time_seconds": 667.5895669460297,
+          "moves_per_second": 1.4619761127556736,
+          "total_nodes_explored": 8043685,
+          "total_prunes": 0,
+          "final_score": 2136
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 922,
+          "time_seconds": 721.156521320343,
+          "moves_per_second": 1.2785019239816884,
+          "total_nodes_explored": 8674138,
+          "total_prunes": 0,
+          "final_score": 2046
+        }
+      ]
+    },
+    {
+      "agent_name": "Expectimax depth=6 (empty_focused)",
+      "num_games": 10,
+      "wins": 3,
+      "win_rate": 0.3,
+      "max_tile_mean": 1280.0,
+      "max_tile_std": 524.6438792171315,
+      "max_tile_max": 2048,
+      "moves_mean": 918.1,
+      "moves_std": 123.86964922853377,
+      "time_mean": 686.4159331560135,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 961,
+          "time_seconds": 671.5030179023743,
+          "moves_per_second": 1.4311179166430998,
+          "total_nodes_explored": 8118692,
+          "total_prunes": 0,
+          "final_score": 2100
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 950,
+          "time_seconds": 713.0098099708557,
+          "moves_per_second": 1.3323799851208658,
+          "total_nodes_explored": 8666791,
+          "total_prunes": 0,
+          "final_score": 2108
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 959,
+          "time_seconds": 754.5613648891449,
+          "moves_per_second": 1.2709370564458862,
+          "total_nodes_explored": 9194685,
+          "total_prunes": 0,
+          "final_score": 2112
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 966,
+          "time_seconds": 696.5214591026306,
+          "moves_per_second": 1.3868919433502513,
+          "total_nodes_explored": 8410625,
+          "total_prunes": 0,
+          "final_score": 2112
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 1008,
+          "time_seconds": 670.3375868797302,
+          "moves_per_second": 1.5037199460827073,
+          "total_nodes_explored": 8246871,
+          "total_prunes": 0,
+          "final_score": 2214
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 976,
+          "time_seconds": 769.2787439823151,
+          "moves_per_second": 1.2687208734607092,
+          "total_nodes_explored": 9301926,
+          "total_prunes": 0,
+          "final_score": 2136
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 555,
+          "time_seconds": 474.07759189605713,
+          "moves_per_second": 1.1706944379722661,
+          "total_nodes_explored": 5762855,
+          "total_prunes": 0,
+          "final_score": 1238
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 909,
+          "time_seconds": 690.8958148956299,
+          "moves_per_second": 1.3156831759609342,
+          "total_nodes_explored": 8462417,
+          "total_prunes": 0,
+          "final_score": 1994
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 922,
+          "time_seconds": 692.0281960964203,
+          "moves_per_second": 1.3323156559238487,
+          "total_nodes_explored": 8568473,
+          "total_prunes": 0,
+          "final_score": 2032
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 975,
+          "time_seconds": 731.9457459449768,
+          "moves_per_second": 1.3320659425941859,
+          "total_nodes_explored": 9034861,
+          "total_prunes": 0,
+          "final_score": 2156
+        }
+      ]
+    },
+    {
+      "agent_name": "Expectimax depth=6 (winner)",
+      "num_games": 10,
+      "wins": 3,
+      "win_rate": 0.3,
+      "max_tile_mean": 1280.0,
+      "max_tile_std": 524.6438792171315,
+      "max_tile_max": 2048,
+      "moves_mean": 848.2,
+      "moves_std": 184.17317937202472,
+      "time_mean": 650.4338261842728,
+      "individual_results": [
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 944,
+          "time_seconds": 696.8181121349335,
+          "moves_per_second": 1.3547294244515873,
+          "total_nodes_explored": 8481621,
+          "total_prunes": 0,
+          "final_score": 2096
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 972,
+          "time_seconds": 746.2423791885376,
+          "moves_per_second": 1.30252586439402,
+          "total_nodes_explored": 9077738,
+          "total_prunes": 0,
+          "final_score": 2124
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 966,
+          "time_seconds": 731.7043590545654,
+          "moves_per_second": 1.320205337095665,
+          "total_nodes_explored": 8836005,
+          "total_prunes": 0,
+          "final_score": 2118
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 778,
+          "time_seconds": 639.9808650016785,
+          "moves_per_second": 1.2156613463715975,
+          "total_nodes_explored": 7744112,
+          "total_prunes": 0,
+          "final_score": 1696
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 747,
+          "time_seconds": 632.8468141555786,
+          "moves_per_second": 1.1803804385058625,
+          "total_nodes_explored": 7782689,
+          "total_prunes": 0,
+          "final_score": 1650
+        },
+        {
+          "won": false,
+          "max_tile": 512,
+          "total_moves": 383,
+          "time_seconds": 366.18201303482056,
+          "moves_per_second": 1.0459279439363949,
+          "total_nodes_explored": 4542043,
+          "total_prunes": 0,
+          "final_score": 836
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 1011,
+          "time_seconds": 702.3585107326508,
+          "moves_per_second": 1.439435821665201,
+          "total_nodes_explored": 8615850,
+          "total_prunes": 0,
+          "final_score": 2226
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 739,
+          "time_seconds": 674.0887758731842,
+          "moves_per_second": 1.0962947707336215,
+          "total_nodes_explored": 8430288,
+          "total_prunes": 0,
+          "final_score": 1614
+        },
+        {
+          "won": false,
+          "max_tile": 1024,
+          "total_moves": 953,
+          "time_seconds": 634.7419109344482,
+          "moves_per_second": 1.501397628836296,
+          "total_nodes_explored": 7951035,
+          "total_prunes": 0,
+          "final_score": 2100
+        },
+        {
+          "won": true,
+          "max_tile": 2048,
+          "total_moves": 989,
+          "time_seconds": 679.3745217323303,
+          "moves_per_second": 1.455750794831338,
+          "total_nodes_explored": 8444407,
+          "total_prunes": 0,
+          "final_score": 2160
+        }
+      ]
+    }
+  ],
+  "dominio_depth6": {
+    "agent_name": "DOMINIO TOTAL - Expectimax (depth=6, aggressive)",
+    "num_games": 10,
+    "wins": 7,
+    "win_rate": 0.7,
+    "max_tile_mean": 1740.8,
+    "max_tile_std": 469.25575116347795,
+    "max_tile_max": 2048,
+    "moves_mean": 941.1,
+    "moves_std": 97.21774529374768,
+    "time_mean": 708.1054350376129,
+    "individual_results": [
+      {
+        "won": false,
+        "max_tile": 1024,
+        "total_moves": 945,
+        "time_seconds": 702.6107182502747,
+        "moves_per_second": 1.3449837519606194,
+        "total_nodes_explored": 8484834,
+        "total_prunes": 0,
+        "final_score": 2112
+      },
+      {
+        "won": false,
+        "max_tile": 1024,
+        "total_moves": 681,
+        "time_seconds": 519.8968062400818,
+        "moves_per_second": 1.309875328769615,
+        "total_nodes_explored": 6320991,
+        "total_prunes": 0,
+        "final_score": 1466
+      },
+      {
+        "won": true,
+        "max_tile": 2048,
+        "total_moves": 993,
+        "time_seconds": 648.8480699062347,
+        "moves_per_second": 1.530404490751585,
+        "total_nodes_explored": 7877371,
+        "total_prunes": 0,
+        "final_score": 2214
+      },
+      {
+        "won": true,
+        "max_tile": 2048,
+        "total_moves": 952,
+        "time_seconds": 780.3409869670868,
+        "moves_per_second": 1.2199794908890944,
+        "total_nodes_explored": 9548153,
+        "total_prunes": 0,
+        "final_score": 2110
+      },
+      {
+        "won": true,
+        "max_tile": 2048,
+        "total_moves": 1030,
+        "time_seconds": 764.2091360092163,
+        "moves_per_second": 1.3477985952625124,
+        "total_nodes_explored": 9288992,
+        "total_prunes": 0,
+        "final_score": 2260
+      },
+      {
+        "won": true,
+        "max_tile": 2048,
+        "total_moves": 958,
+        "time_seconds": 803.7970199584961,
+        "moves_per_second": 1.1918431845510775,
+        "total_nodes_explored": 9799579,
+        "total_prunes": 0,
+        "final_score": 2102
+      },
+      {
+        "won": true,
+        "max_tile": 2048,
+        "total_moves": 968,
+        "time_seconds": 630.7053391933441,
+        "moves_per_second": 1.5347896075179053,
+        "total_nodes_explored": 7682326,
+        "total_prunes": 0,
+        "final_score": 2112
+      },
+      {
+        "won": true,
+        "max_tile": 2048,
+        "total_moves": 992,
+        "time_seconds": 786.628045797348,
+        "moves_per_second": 1.2610788609685042,
+        "total_nodes_explored": 9621074,
+        "total_prunes": 0,
+        "final_score": 2148
+      },
+      {
+        "won": false,
+        "max_tile": 1024,
+        "total_moves": 867,
+        "time_seconds": 688.6763529777527,
+        "moves_per_second": 1.2589367941140968,
+        "total_nodes_explored": 8333320,
+        "total_prunes": 0,
+        "final_score": 1896
+      },
+      {
+        "won": true,
+        "max_tile": 2048,
+        "total_moves": 1025,
+        "time_seconds": 755.341875076294,
+        "moves_per_second": 1.3570014238869903,
+        "total_nodes_explored": 9183771,
+        "total_prunes": 0,
+        "final_score": 2284
+      }
+    ]
+  }
+}
